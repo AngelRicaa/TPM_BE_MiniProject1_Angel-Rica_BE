@@ -1,0 +1,15 @@
+{
+  "name": "nyiram",
+  "version": "1.0.0",
+  "description": "A simple plant care management application built with HTML, CSS, and Vanilla JavaScript.",
+  "main": "index.html",
+  "scripts": {},
+  "keywords": [
+    "plant-care",
+    "javascript",
+    "vanilla-javascript"
+  ],
+  "author": "Angel Rica",
+  "license": "ISC",
+  "type": "module"
+}
